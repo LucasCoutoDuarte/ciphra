@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ciphra</string>
+
+    <string name="create_title">Crie sua senha mestra</string>
+    <string name="create_warning">Ela é a única forma de recuperar seus dados. Se você a esquecer, ninguém poderá abrir o cofre.</string>
+    <string name="create_requirement">Use pelo menos 10 caracteres e evite palavras comuns e sequências.</string>
+    <string name="create_action">Criar cofre</string>
+    <string name="master_password">Senha mestra</string>
+    <string name="confirm_password">Repita a senha mestra</string>
+
+    <string name="strength_weak">Senha fraca</string>
+    <string name="strength_fair">Senha razoável</string>
+    <string name="strength_good">Senha boa</string>
+    <string name="strength_strong">Senha forte</string>
+
+    <string name="unlock_action">Desbloquear</string>
+    <string name="unlock_biometric">Desbloquear com biometria</string>
+    <string name="biometric_title">Desbloquear o Ciphra</string>
+    <string name="biometric_use_password">Usar senha mestra</string>
+    <plurals name="wait_seconds">
+        <item quantity="one">Muitas tentativas. Aguarde %d segundo.</item>
+        <item quantity="many">Muitas tentativas. Aguarde %d segundos.</item>
+        <item quantity="other">Muitas tentativas. Aguarde %d segundos.</item>
+    </plurals>
+
+
+    <string name="lock_timeout">Bloquear ao sair do app</string>
+    <string name="timeout_immediately">Imediatamente</string>
+    <plurals name="timeout_seconds">
+        <item quantity="one">Após %d segundo</item>
+        <item quantity="many">Após %d segundos</item>
+        <item quantity="other">Após %d segundos</item>
+    </plurals>
+    <string name="lock_now">Bloquear agora</string>
+
+    <string name="settings">Ajustes</string>
+    <string name="back">Voltar</string>
+    <string name="search">Buscar</string>
+    <string name="all_categories">Todas</string>
+    <string name="add_credential">Nova credencial</string>
+    <string name="edit_credential">Editar credencial</string>
+    <string name="empty_vault">Seu cofre está vazio. Adicione a primeira credencial.</string>
+    <string name="no_results">Nenhum resultado.</string>
+    <string name="field_title">Título</string>
+    <string name="field_username">Usuário</string>
+    <string name="field_password">Senha</string>
+    <string name="field_url">URL</string>
+    <string name="field_notes">Notas</string>
+    <string name="field_category">Categoria</string>
+    <string name="updated_at">Atualizado em %s</string>
+    <string name="password_hidden">Senha oculta</string>
+    <string name="show">Mostrar</string>
+    <string name="hide">Ocultar</string>
+    <string name="copy_password">Copiar senha</string>
+    <string name="copy_username">Copiar usuário</string>
+    <string name="notice_copied">Copiado. Será apagado em cerca de 30 segundos.</string>
+    <string name="edit">Editar</string>
+    <string name="save">Salvar</string>
+    <string name="delete">Excluir</string>
+    <string name="cancel">Cancelar</string>
+    <string name="delete_title">Excluir esta credencial?</string>
+    <string name="delete_text">Não é possível desfazer.</string>
+    <string name="discard_title">Descartar as alterações?</string>
+    <string name="discard">Descartar</string>
+    <string name="keep_editing">Continuar editando</string>
+    <string name="generator">Gerador de senha</string>
+    <string name="generator_length">Comprimento: %d</string>
+    <string name="generate">Gerar</string>
+    <string name="set_lowercase">a–z</string>
+    <string name="set_uppercase">A–Z</string>
+    <string name="set_digits">0–9</string>
+    <string name="set_symbols">!@#</string>
+    <string name="error_title_required">Informe um título.</string>
+    <string name="error_invalid_text">O texto tem caracteres inválidos.</string>
+
+    <string name="error_mismatch">As senhas não são iguais.</string>
+    <string name="error_wrong_password">Senha incorreta.</string>
+    <string name="error_corrupt">O arquivo do cofre está danificado.</string>
+    <string name="error_version">Este cofre foi criado por uma versão mais nova do app.</string>
+    <string name="error_storage">Não foi possível ler ou gravar no aparelho. Verifique o espaço livre.</string>
+    <string name="error_biometric_invalid">A biometria mudou ou não está mais disponível. Use a senha mestra e ative-a novamente.</string>
+    <string name="error_biometric_failed">Não foi possível confirmar a biometria. Use a senha mestra.</string>
+    <string name="error_biometric_enable">Não foi possível ativar a biometria.</string>
+
+    <string name="backup">Backup</string>
+    <string name="backup_password">Senha do backup</string>
+    <string name="confirm_backup_password">Repita a senha do backup</string>
+    <string name="export_title">Exportar</string>
+    <string name="export_text">Gera um arquivo cifrado com todas as credenciais. Sem a senha escolhida aqui, ninguém poderá abri-lo.</string>
+    <string name="export_action">Exportar backup</string>
+    <string name="restore_title">Restaurar backup</string>
+    <string name="restore_text">Mescla o backup a este cofre. Se um item existir nos dois, fica a versão mais recente. Itens que você excluiu podem voltar.</string>
+    <string name="restore_choose">Escolher arquivo</string>
+    <string name="restore_password_text">Informe a senha usada ao exportar este backup.</string>
+    <string name="restore_action">Restaurar</string>
+    <string name="restore_done">Backup restaurado. Novas: %1$d. Atualizadas: %2$d. Sem mudança: %3$d.</string>
+    <string name="backup_done">Backup gravado e conferido.</string>
+    <string name="error_backup_write">O backup não foi concluído. Apague o arquivo criado e tente de novo.</string>
+    <string name="error_backup_read">Não foi possível ler o arquivo.</string>
+    <string name="error_backup_password">Senha incorreta ou arquivo adulterado. O cofre não foi alterado.</string>
+    <string name="error_backup_invalid">O arquivo não é um backup válido ou está danificado. O cofre não foi alterado.</string>
+    <string name="error_backup_version">Este backup foi criado por uma versão mais nova do app.</string>
+    <string name="error_backup_locked">O cofre foi bloqueado antes de terminar. Tente de novo.</string>
+    <string name="error_backup_memory">Este aparelho não tem memória suficiente para abrir o backup.</string>
+    <string name="error_no_picker">O aparelho não tem um seletor de arquivos.</string>
+</resources>
