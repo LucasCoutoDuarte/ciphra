@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/LucasCoutoDuarte/ciphra/releases/download/v0.1.0-teste/ciphra-0.1.0-teste.apk"><img alt="Baixar o APK" src="https://img.shields.io/badge/baixar-APK%20de%20teste-2E7D32"></a>
   <a href="LICENSE"><img alt="Licença MIT" src="https://img.shields.io/badge/licen%C3%A7a-MIT-12343B"></a>
   <img alt="Android 8.0 ou superior" src="https://img.shields.io/badge/Android-8.0%2B-12343B?logo=android&logoColor=white">
   <img alt="Kotlin 2.4.21" src="https://img.shields.io/badge/Kotlin-2.4.21-12343B?logo=kotlin&logoColor=white">
@@ -17,7 +18,17 @@ O Ciphra guarda senhas em um cofre cifrado que fica só no aparelho. O app não 
 
 ## Conteúdo
 
-[Para quem está avaliando o projeto](#para-quem-está-avaliando-o-projeto) · [Telas](#telas) · [Objetivo](#objetivo) · [Metas e resultados](#metas-e-resultados) · [Funcionalidades](#funcionalidades) · [Segurança](#segurança) · [Arquitetura](#arquitetura) · [Decisões técnicas](#decisões-técnicas) · [Testes](#testes) · [Como executar](#como-executar) · [Situação e próximos passos](#situação-e-próximos-passos)
+[Baixar](#baixar) · [Para quem está avaliando o projeto](#para-quem-está-avaliando-o-projeto) · [Telas](#telas) · [Objetivo](#objetivo) · [Metas e resultados](#metas-e-resultados) · [Funcionalidades](#funcionalidades) · [Segurança](#segurança) · [Arquitetura](#arquitetura) · [Decisões técnicas](#decisões-técnicas) · [Testes](#testes) · [Como executar](#como-executar) · [Situação e próximos passos](#situação-e-próximos-passos)
+
+## Baixar
+
+**[Baixar o APK do Ciphra 0.1.0](https://github.com/LucasCoutoDuarte/ciphra/releases/download/v0.1.0-teste/ciphra-0.1.0-teste.apk)** (1,4 MB, Android 8.0 ou superior)
+
+1. Abra o link no celular e baixe o arquivo.
+2. Abra o APK e, se o Android pedir, permita a instalação por esse navegador ou gerenciador de arquivos.
+3. Crie a senha mestra. Ela não pode ser recuperada.
+
+**Esta é uma versão de teste: use dados fictícios.** O app ainda não foi validado em aparelho físico nem passou por auditoria externa. A assinatura também é de teste, então passar à versão definitiva exigirá desinstalar esta, o que apaga o cofre. Exporte um backup antes. O SHA-256 do arquivo está na [página da versão](https://github.com/LucasCoutoDuarte/ciphra/releases/tag/v0.1.0-teste).
 
 ## Para quem está avaliando o projeto
 
