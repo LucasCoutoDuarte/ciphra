@@ -34,13 +34,23 @@ Com cinco minutos, estes são os arquivos que mostram melhor como o app foi cons
 
 ## Telas
 
-| Criar o cofre | Credenciais | Busca | Detalhes |
-|:---:|:---:|:---:|:---:|
-| <picture><source media="(prefers-color-scheme: dark)" srcset="docs/imagens/criar-escuro.png"><img src="docs/imagens/criar-claro.png" width="200" alt="Criação da senha mestra, com medidor de força"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="docs/imagens/lista-escuro.png"><img src="docs/imagens/lista-claro.png" width="200" alt="Lista de credenciais com filtro por categoria"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="docs/imagens/busca-escuro.png"><img src="docs/imagens/busca-claro.png" width="200" alt="Busca por papiro mostrando um resultado"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="docs/imagens/detalhe-escuro.png"><img src="docs/imagens/detalhe-claro.png" width="200" alt="Detalhes de uma credencial com a senha visível"></picture> |
-
-| Gerador de senha | Desbloqueio | Ajustes | Backup |
-|:---:|:---:|:---:|:---:|
-| <picture><source media="(prefers-color-scheme: dark)" srcset="docs/imagens/gerador-escuro.png"><img src="docs/imagens/gerador-claro.png" width="200" alt="Nova credencial com o gerador de senha"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="docs/imagens/desbloquear-escuro.png"><img src="docs/imagens/desbloquear-claro.png" width="200" alt="Desbloqueio com a senha mestra"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="docs/imagens/ajustes-escuro.png"><img src="docs/imagens/ajustes-claro.png" width="200" alt="Ajustes de bloqueio automático e biometria"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="docs/imagens/backup-escuro.png"><img src="docs/imagens/backup-claro.png" width="200" alt="Exportação e restauração de backup"></picture> |
+<table>
+  <tr>
+    <td width="33%" align="center"><b>Criar o cofre</b><br><br><picture><source media="(prefers-color-scheme: dark)" srcset="docs/imagens/criar-escuro.png"><img src="docs/imagens/criar-claro.png" width="230" alt="Criação da senha mestra, com medidor de força"></picture></td>
+    <td width="33%" align="center"><b>Desbloquear</b><br><br><picture><source media="(prefers-color-scheme: dark)" srcset="docs/imagens/desbloquear-escuro.png"><img src="docs/imagens/desbloquear-claro.png" width="230" alt="Desbloqueio com a senha mestra"></picture></td>
+    <td width="33%" align="center"><b>Credenciais</b><br><br><picture><source media="(prefers-color-scheme: dark)" srcset="docs/imagens/lista-escuro.png"><img src="docs/imagens/lista-claro.png" width="230" alt="Lista de credenciais do cofre"></picture></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><b>Filtrar por categoria</b><br><br><picture><source media="(prefers-color-scheme: dark)" srcset="docs/imagens/filtro-escuro.png"><img src="docs/imagens/filtro-claro.png" width="230" alt="Lista filtrada pela categoria Finanças"></picture></td>
+    <td width="33%" align="center"><b>Buscar</b><br><br><picture><source media="(prefers-color-scheme: dark)" srcset="docs/imagens/busca-escuro.png"><img src="docs/imagens/busca-claro.png" width="230" alt="Busca por papiro mostrando um resultado"></picture></td>
+    <td width="33%" align="center"><b>Ver e copiar</b><br><br><picture><source media="(prefers-color-scheme: dark)" srcset="docs/imagens/detalhe-escuro.png"><img src="docs/imagens/detalhe-claro.png" width="230" alt="Detalhes de uma credencial com a senha visível"></picture></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><b>Gerar senha</b><br><br><picture><source media="(prefers-color-scheme: dark)" srcset="docs/imagens/gerador-escuro.png"><img src="docs/imagens/gerador-claro.png" width="230" alt="Nova credencial com o gerador de senha"></picture></td>
+    <td width="33%" align="center"><b>Ajustar o bloqueio</b><br><br><picture><source media="(prefers-color-scheme: dark)" srcset="docs/imagens/ajustes-escuro.png"><img src="docs/imagens/ajustes-claro.png" width="230" alt="Ajustes de bloqueio automático e biometria"></picture></td>
+    <td width="33%" align="center"><b>Fazer backup</b><br><br><picture><source media="(prefers-color-scheme: dark)" srcset="docs/imagens/backup-escuro.png"><img src="docs/imagens/backup-claro.png" width="230" alt="Exportação e restauração de backup"></picture></td>
+  </tr>
+</table>
 
 As imagens acompanham o tema claro ou escuro do seu GitHub. São telas do código do app, executado no computador com o Robolectric e com dados fictícios. No aparelho, o `FLAG_SECURE` bloqueia capturas de tela.
 
@@ -83,7 +93,7 @@ As metas foram definidas antes do código.
 ### Como as chaves se relacionam
 
 ```mermaid
-flowchart LR
+flowchart TD
     S[Senha mestra] -->|Argon2id, 64 MiB, 3 iterações| KEK[Chave derivada]
     B[Biometria] -->|libera o Android Keystore| K[Chave do aparelho]
     KEK -->|AES-256-GCM| DEK[Chave do cofre]
